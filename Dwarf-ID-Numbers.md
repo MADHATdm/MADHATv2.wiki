@@ -1,4 +1,4 @@
-#ID     Dwarf Name
+#ID     Dwarf Name\n
 1       Aquarius_II
 2       Bootes_I
 3       Bootes_II
