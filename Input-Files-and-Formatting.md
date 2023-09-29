@@ -1,4 +1,4 @@
-The dwarfset.dat files are formatted in the same manner as in MADHAT 1.0.
+The dwarfset.dat files are formatted in the same manner as in MADHAT 1.0 (please see [MADHAT 1.0's Input Files and Formatting page](https://github.com/MADHATdm/MADHAT/wiki/Input-Files-and-Formatting)).
 
 The model files are formatted according to the following example:
 
