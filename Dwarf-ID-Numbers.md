@@ -1,4 +1,4 @@
-#ID     Dwarf Name\newline
+#ID     Dwarf Name\new_line
 1       Aquarius_II
 2       Bootes_I
 3       Bootes_II
