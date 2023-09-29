@@ -1,4 +1,5 @@
-#ID     Dwarf Name  return
+#ID     Dwarf Name
+
 1       Aquarius_II
 2       Bootes_I
 3       Bootes_II
