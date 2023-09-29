@@ -1,6 +1,6 @@
 #ID     Dwarf Name
 
-1       Aquarius_II
+1       Aquarius_II  
 2       Bootes_I
 3       Bootes_II
 4       Bootes_III
