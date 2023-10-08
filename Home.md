@@ -5,6 +5,7 @@ MADHAT 2.0 places bounds on the dark matter annihilation cross section through a
 
 MADHAT wiki contents:  
 [Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/Dwarf-ID-Numbers)  
+[Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/Energy-Bins)
 [Input Files and Formatting](https://github.com/MADHATdm/MADHATv2/wiki/Input-Files-and-Formatting)  
 [Output Formatting](https://github.com/MADHATdm/MADHATv2/wiki/Output-Format)  
 [Required Libraries](https://github.com/MADHATdm/MADHATv2/wiki/Required-Libraries)  
