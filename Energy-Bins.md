@@ -1,4 +1,4 @@
-MADHAT 2.0 includes the option to conduct an energy-binned analysis. These energy bins are:
+MADHAT 2.0 includes the option to conduct an energy-binned analysis. These energy bins are:  
 1 [1, 1.33352143)  
 1 [1.33352143, 1.77827941)  
 1 [1.77827941, 2.37137371)  
