@@ -1,4 +1,48 @@
-In order to run MADHAT, type
+Before running MADHAT 2.0, one should ensure that the run parameters are set to their liking. Said parameters are can be edited at the top of MADHAT_2_0.py, shown below:
+
+    #!/usr/bin/env python
+    # coding: utf-8
+    
+    import numpy as np
+    
+    #target beta and related
+    beta_target = 0.95
+    beta_tolerance = 0.001
+
+    #whether binning takes place, the type of weighting to take place, and related
+    binning = 1
+    weighting_type_flag = 1
+    weights_original = np.array([[]])
+
+    #parameters pertinent to the convergence aspect of the algorithm
+    weight_raising_amount = 2
+    convergence_tolerance = 1e-4
+
+    #parameters related to different probability tolerances
+    bgd_prob_sum_tolerance = 1e-4
+    P_sig_ij_tol_denom = 1e4
+    P_bar_zero_out_threshold_denom = 1e4
+    energy_fraction_zero_out_threshold_denom = 1e4
+
+    #filepaths
+    model_filepath = "Input/DMbb16bins.dat"
+    set_filepath = "Input/SetA.dat"
+    NOBS_filepath = "PMFdata/NOBS_8_bins_per_decade.dat"
+    pmf_data_filepath = "PMFdata/pmf_file_8_bins_per_decade.dat"
+
+These parameters can be described as follows:
+* `beta_target` (default = 0.95) sets the desired confidence level for the exclusion bound.
+* `binning`: takes the value 0 or 1. If `binning` = 1, then a multi-energy-binned analysis will be performed. If `binning` = 0, then a single-energy-binned analysis will be performed. For more information, please see Energy Bins.
+* `weighting`: takes the value 0 or 1. If `weighting` = 1, then optimal weights will be chosen, as described in Section II C. If `weighting` = 0 then weights will be selected by the user, in the array `weights_original`.
+* `beta_tolerance` (default = 0.001): takes a positive value less than 1. Decreasing `beta_tolerance` improves accuracy, at the cost of computational efficiency.
+* `weight_raising_amount` (default = 2): takes a positive value. Decreasing `weight_raising_amount` improves accuracy, at the cost of computational efficiency.
+* `convergence_tolerance` (default = 0.0001): Decreasing `convergence_tolerance` improves accuracy, at the cost of computational efficiency
+* `bgd_prob_sum_tolerance` (default = 0.0001): takes a positive value less than 1. Decreasing `bgd_prob_sum_tolerance` improves accuracy, at the cost of computational efficiency.
+* `P_sig_ij_tol_denom` (default = 10^4): takes a positive value. Increasing `P_sig_ij_tol_denom` improves accuracy, at the cost of computational efficiency.
+* `P_bar_zero_out_threshold_denom` (default = 10^4): takes a positive value. Increasing `P_bar_zero_out_threshold_denom` improves accuracy, at the cost of computational efficiency.
+* `energy_fraction_zero_out_threshold_denom` (default = 10^4): takes a positive value. Increasing `energy_fraction_zero_out_threshold_denom` improves accuracy, at the cost of computational efficiency.
+
+In order to run MADHAT 2.0, type
 
     python3 MADHAT_2_0.py
 
