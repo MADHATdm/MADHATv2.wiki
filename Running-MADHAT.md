@@ -32,7 +32,7 @@ Before running MADHAT 2.0, one should ensure that the run parameters are set to 
 
 These parameters can be described as follows:
 * `beta_target` (default = 0.95) sets the desired confidence level for the exclusion bound.
-* `binning`: takes the value 0 or 1. If `binning` = 1, then a multi-energy-binned analysis will be performed. If `binning` = 0, then a single-energy-binned analysis will be performed. For more information, please see Energy Bins.
+* `binning`: takes the value 0 or 1. If `binning` = 1, then a multi-energy-binned analysis will be performed. If `binning` = 0, then a single-energy-binned analysis will be performed. For more information, please see [Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/Energy-Bins).
 * `weighting`: takes the value 0 or 1. If `weighting` = 1, then optimal weights will be chosen, as described in Section II C. If `weighting` = 0 then weights will be selected by the user, in the array `weights_original`.
 * `beta_tolerance` (default = 0.001): takes a positive value less than 1. Decreasing `beta_tolerance` improves accuracy, at the cost of computational efficiency.
 * `weight_raising_amount` (default = 2): takes a positive value. Decreasing `weight_raising_amount` improves accuracy, at the cost of computational efficiency.
