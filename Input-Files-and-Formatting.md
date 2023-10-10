@@ -1,4 +1,4 @@
-The dwarfset.dat files are formatted in the same manner as in MADHAT 1.0 (please see [MADHAT 1.0's Input Files and Formatting page](https://github.com/MADHATdm/MADHAT/wiki/Input-Files-and-Formatting)).
+The dwarfset.dat files are formatted in the same manner as in MADHAT 1.0 (please see [MADHAT 1.0's Input Files and Formatting page](https://github.com/MADHATdm/MADHAT/wiki/Input-Files-and-Formatting)). The file `set0.dat` contains every dwarf listed in Dwarf ID Numbers besides Carina III while `set0wcariii.dat` does in fact include every dwarf listed in Dwarf ID Numbers.
 
 The model files are formatted according to the following example:
 
