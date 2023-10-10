@@ -32,7 +32,7 @@ Before running MADHAT 2.0, one should ensure that the run parameters are set to 
 
 These parameters can be described as follows:
 * `beta_target` (default = 0.95) sets the desired confidence level for the exclusion bound.
-* `binning`: takes the value 0 or 1. If `binning` = 1, then a multi-energy-binned analysis will be performed. If `binning` = 0, then a single-energy-binned analysis will be performed. For more information, please see [Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/Energy-Bins).
+* `binning`: takes the value 0 or 1. If `binning` = 1, then a multi-energy-binned (8bpd) analysis will be performed. If `binning` = 0, then a single-energy-binned analysis will be performed. For more information, please see [Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/Energy-Bins).
 * `weighting`: takes the value 0 or 1. If `weighting` = 1, then optimal weights will be chosen, as described in Section II C. If `weighting` = 0 then weights will be selected by the user, in the array `weights_original`. Please note that if `weighting` is set to 0, `weights_original` must have a shape of (\<number of dwarfs being used in analysis\>, \<number of energy bins being used in analysis\>).
 * `beta_tolerance` (default = 0.001): takes a positive value less than 1. Decreasing `beta_tolerance` improves accuracy, at the cost of computational efficiency.
 * `weight_raising_amount` (default = 2): takes a positive value. Decreasing `weight_raising_amount` improves accuracy, at the cost of computational efficiency.
@@ -41,10 +41,10 @@ These parameters can be described as follows:
 * `P_sig_ij_tol_denom` (default = 10^4): takes a positive value. Increasing `P_sig_ij_tol_denom` improves accuracy, at the cost of computational efficiency.
 * `P_bar_zero_out_threshold_denom` (default = 10^4): takes a positive value. Increasing `P_bar_zero_out_threshold_denom` improves accuracy, at the cost of computational efficiency.
 * `energy_fraction_zero_out_threshold_denom` (default = 10^4): takes a positive value. Increasing `energy_fraction_zero_out_threshold_denom` improves accuracy, at the cost of computational efficiency.
-* `model_filepath`:
-* `set_filepath`:
-* `NOBS_filepath`:
-* `pmf_data_filepath`:
+* `model_filepath`: file path for the particle physics model to be probed <!-- "file path" over "filepath" in this context per https://english.stackexchange.com/questions/428215/filepath-or-file-path and how to make this comment per https://gist.github.com/jonikarppinen/47dc8c1d7ab7e911f4c9 -->
+* `set_filepath`: file path for the set of dwarfs to be used in the analysis
+* `NOBS_filepath`: file path for the data to be used concerning photon counts from the target dwarfs
+* `pmf_data_filepath`: file path for the background count probability mass functions to be used
 
 In order to run MADHAT 2.0, type
 
