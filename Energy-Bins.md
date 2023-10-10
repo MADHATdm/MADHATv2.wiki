@@ -1,4 +1,4 @@
-MADHAT 2.0 includes the option to conduct an energy-binned analysis. These energy bins (in GeV) are:  
+MADHAT 2.0 includes the option to conduct a multi-energy-binned analysis. We've denoted our choice of binning as "8bpd" (short for "8 bins per decade"). These energy bins (in GeV) are:  
 1. [1, 1.33352143)  
 1. [1.33352143, 1.77827941)  
 1. [1.77827941, 2.37137371)  
@@ -16,4 +16,4 @@ MADHAT 2.0 includes the option to conduct an energy-binned analysis. These energ
 1. [56.23413252, 74.98942093)  
 1. [74.98942093, 100]  
 
-Please note that, in addition to setting `binning` to `1`, `NOBS_filepath` should be set to `PMFdata/NOBS_8_bins_per_decade.dat` and `pmf_data_filepath` should be set to `PMFdata/pmf_file_8_bins_per_decade.dat` within MADHAT_2_0.py if a binned analysis is desired.
+Please note that, in addition to setting `binning` to `1`, `NOBS_filepath` should be set to `PMFdata/nobs8bpd.dat` and `pmf_data_filepath` should be set to `PMFdata/pmf8bpd.dat` within `madhat2.py` if a binned analysis is desired.
