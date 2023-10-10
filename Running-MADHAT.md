@@ -41,6 +41,10 @@ These parameters can be described as follows:
 * `P_sig_ij_tol_denom` (default = 10^4): takes a positive value. Increasing `P_sig_ij_tol_denom` improves accuracy, at the cost of computational efficiency.
 * `P_bar_zero_out_threshold_denom` (default = 10^4): takes a positive value. Increasing `P_bar_zero_out_threshold_denom` improves accuracy, at the cost of computational efficiency.
 * `energy_fraction_zero_out_threshold_denom` (default = 10^4): takes a positive value. Increasing `energy_fraction_zero_out_threshold_denom` improves accuracy, at the cost of computational efficiency.
+* `model_filepath`:
+* `set_filepath`:
+* `NOBS_filepath`:
+* `pmf_data_filepath`:
 
 In order to run MADHAT 2.0, type
 
