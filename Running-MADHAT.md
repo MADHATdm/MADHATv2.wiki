@@ -25,10 +25,10 @@ Before running MADHAT 2.0, one should ensure that the run parameters are set to 
     energy_fraction_zero_out_threshold_denom = 1e4
 
     #filepaths
-    model_filepath = "Input/DMbb16bins.dat"
-    set_filepath = "Input/SetA.dat"
-    NOBS_filepath = "PMFdata/NOBS_8_bins_per_decade.dat"
-    pmf_data_filepath = "PMFdata/pmf_file_8_bins_per_decade.dat"
+    model_filepath = "Input/dmbb.dat"
+    set_filepath = "Input/set0.dat"
+    NOBS_filepath = "PMFdata/nobs8bpd.dat"
+    pmf_data_filepath = "PMFdata/pmf8bpd.dat"
 
 These parameters can be described as follows:
 * `beta_target` (default = 0.95) sets the desired confidence level for the exclusion bound.
@@ -44,6 +44,6 @@ These parameters can be described as follows:
 
 In order to run MADHAT 2.0, type
 
-    python3 MADHAT_2_0.py
+    python3 madhat2.py
 
-in the command line (while in the directory in which MADHAT_2_0.py is located, namely MADHAT_2_0), and press Enter/Return.
+in the command line (while in the directory in which madhat2.py is located, namely MADHAT_2_0), and press Enter/Return.
