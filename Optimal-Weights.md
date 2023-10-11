@@ -2,6 +2,8 @@ MADHAT 2.0 includes the option to optimally weight the photons. Following the lo
 
 &nbsp;  
 
-*: A. Geringer-Sameth, S. M. Koushiappas and M. G. Walker, “Comprehensive search for dark matter annihilation in dwarf galaxies,” Phys. Rev. D 91, no.8, 083535 (2015) doi:10.1103/PhysRevD.91.083535 [arXiv:1410.2242 [astro-ph.CO]]
+*: A. Geringer-Sameth, S. M. Koushiappas and M. G. Walker, “Comprehensive search for dark matter annihilation in dwarf galaxies,” Phys. Rev. D **91**, no.8, 083535 (2015) doi:10.1103/PhysRevD.91.083535 [arXiv:1410.2242 [astro-ph.CO]]
 
 <!-- Learned how to make superscripts in Markdown from https://gist.github.com/bt5e/7507535#file-gistfile1-md and https://gist.githubusercontent.com/bt5e/7507535/raw/7eaa015130b2b8b2372e41f81cc5c1c6a1407972/gistfile1.md -->
+
+<!-- Learned how to bold text in Markdown from https://github.com/mattcone/markdown-guide/blob/master/_basic-syntax/bold.md#:~:text=To%20bold%20text%2C%20add%20two,without%20spaces%20around%20the%20letters.&text=I%20just%20love%20**bold%20text**. -->
