@@ -15,7 +15,7 @@ A given output file begins with a full copy of the contents of the set file used
 
 Please note that results for only the first 6 of the 9 masses included in `dmbb.dat` are shown.  
 Column descriptions are as follows:
-1. `Mass (GeV)`: dark matter particle mass in GeV
+1. `Mass(GeV)`: dark matter particle mass in GeV
 1. `Spectrum`: the annihilation spectrum integrated from 1-100 GeV
 1. `Beta`: the target value of $\beta$
 1. `Nbound`: 
