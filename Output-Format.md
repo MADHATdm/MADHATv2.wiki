@@ -13,4 +13,6 @@ A given output file begins with a full copy of the contents of the set file used
     200     21.0806469890758        0.95    0       2.7462175167122e-30     6.24905733801508e-30    2.03616497150158e-30    1.30963673441461e-25    2.98009716838661e-25    9.71021569769633e-26
     500     33.6607135299825        0.95    0       1.97689368454187e-30    4.38690069442934e-30    1.43735059998693e-30    3.69011469156936e-25    8.18868856203617e-25    2.68299130470285e-25
 
-Please note that results for only the first 6 of the 9 masses included in `dmbb.dat` are shown.
+Please note that results for only the first 6 of the 9 masses included in `dmbb.dat` are shown.  
+Column descriptions are as follows:
+1
