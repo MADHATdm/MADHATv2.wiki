@@ -18,3 +18,5 @@ The model files are formatted according to the following example:
     100     13.6097     0.2009      0.1793      0.1567
     200     21.0806     0.1520      0.1480      0.1396
     500     33.6607     0.1153      0.1138      0.1109 
+
+Please note that, for the sake of visual clarity, only 3 out of the 16 8bpd energy bin fractions and only 6 out of the 9 masses included in `dmbb.dat` are shown.
