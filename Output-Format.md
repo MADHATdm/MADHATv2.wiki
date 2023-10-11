@@ -15,4 +15,13 @@ A given output file begins with a full copy of the contents of the set file used
 
 Please note that results for only the first 6 of the 9 masses included in `dmbb.dat` are shown.  
 Column descriptions are as follows:
-1
+1. `Mass (GeV)`: dark matter particle mass in GeV
+1. `Spectrum`: the annihilation spectrum integrated from 1-100 GeV
+1. `Beta`: the target value of $\beta$
+1. `Nbound`: 
+1. `PhiPP(cm^3 s^-1 GeV^-2)`: $\beta$-level confidence upper bound on $\Phi_{PP}$ in cm\textsuperscript{3} s\textsuperscript{-1} GeV\textsuperscript{-2}
+1. `+dPhiPP`: additive uncertainty for the $\beta$-level confidence upper bound on $\Phi_{PP}$ in the same units as in `PhiPP(cm^3 s^-1 GeV^-2)`)
+1. `-dPhiPP`: 
+1. `sigv(cm^3 s^-1)`: 
+1. `+dsigv`: 
+1. `-dsigv`: 
