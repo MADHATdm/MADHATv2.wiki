@@ -25,3 +25,5 @@ Column descriptions are as follows:
 1. `sigv(cm^3 s^-1)`: 
 1. `+dsigv`: 
 1. `-dsigv`: 
+
+<!-- Learned how to make superscripts in Markdown from https://gist.github.com/bt5e/7507535#file-gistfile1-md and https://gist.githubusercontent.com/bt5e/7507535/raw/7eaa015130b2b8b2372e41f81cc5c1c6a1407972/gistfile1.md -->
