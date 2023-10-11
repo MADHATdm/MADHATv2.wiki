@@ -18,7 +18,7 @@ Column descriptions are as follows:
 1. `Mass(GeV)`: dark matter particle mass in GeV
 1. `Spectrum`: the annihilation spectrum integrated from 1-100 GeV
 1. `Beta`: the target value of $\beta$
-1. `Nbound`: 
+1. `Nbound`: relevant for MADHAT 1.0 but not for MADHAT 2.0
 1. `PhiPP(cm^3 s^-1 GeV^-2)`: $\beta$-level confidence upper bound on $\Phi_{PP}$ in cm<sup>3</sup> s<sup>-1</sup> GeV<sup>-2</sup>
 1. `+dPhiPP`: additive uncertainty for the $\beta$-level confidence upper bound on $\Phi_{PP}$ in the same units as in `PhiPP(cm^3 s^-1 GeV^-2)`)
 1. `-dPhiPP`: subtractive uncertainty for the $\beta$-level confidence upper bound on $\Phi_{PP}$ in the same units as in `PhiPP(cm^3 s^-1 GeV^-2)`)
