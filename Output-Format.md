@@ -21,9 +21,9 @@ Column descriptions are as follows:
 1. `Nbound`: 
 1. `PhiPP(cm^3 s^-1 GeV^-2)`: $\beta$-level confidence upper bound on $\Phi_{PP}$ in cm<sup>3</sup> s<sup>-1</sup> GeV<sup>-2</sup>
 1. `+dPhiPP`: additive uncertainty for the $\beta$-level confidence upper bound on $\Phi_{PP}$ in the same units as in `PhiPP(cm^3 s^-1 GeV^-2)`)
-1. `-dPhiPP`: 
-1. `sigv(cm^3 s^-1)`: 
-1. `+dsigv`: 
-1. `-dsigv`: 
+1. `-dPhiPP`: subtractive uncertainty for the $\beta$-level confidence upper bound on $\Phi_{PP}$ in the same units as in `PhiPP(cm^3 s^-1 GeV^-2)`)
+1. `sigv(cm^3 s^-1)`: $\beta$-level confidence upper bound on $(\sigma v)_0$ in cm<sup>3</sup> s<sup>-1</sup>
+1. `+dsigv`: additive uncertainty for the $\beta$-level confidence upper bound on $(\sigma v)_0$ in the same units as in `sigv(cm^3 s^-1)`
+1. `-dsigv`: subtractive uncertainty for the $\beta$-level confidence upper bound on $(\sigma v)_0$ in the same units as in `sigv(cm^3 s^-1)`
 
 <!-- Learned how to make superscripts in Markdown from https://gist.github.com/bt5e/7507535#file-gistfile1-md and https://gist.githubusercontent.com/bt5e/7507535/raw/7eaa015130b2b8b2372e41f81cc5c1c6a1407972/gistfile1.md -->
