@@ -19,7 +19,7 @@ Column descriptions are as follows:
 1. `Spectrum`: the annihilation spectrum integrated from 1-100 GeV
 1. `Beta`: the target value of $\beta$
 1. `Nbound`: 
-1. `PhiPP(cm^3 s^-1 GeV^-2)`: $\beta$-level confidence upper bound on $\Phi_{PP}$ in cm\textsuperscript{3} s\textsuperscript{-1} GeV\textsuperscript{-2}
+1. `PhiPP(cm^3 s^-1 GeV^-2)`: $\beta$-level confidence upper bound on $\Phi_{PP}$ in cm<sup>3</sup> s<sup>-1</sup> GeV<sup>-2</sup>
 1. `+dPhiPP`: additive uncertainty for the $\beta$-level confidence upper bound on $\Phi_{PP}$ in the same units as in `PhiPP(cm^3 s^-1 GeV^-2)`)
 1. `-dPhiPP`: 
 1. `sigv(cm^3 s^-1)`: 
