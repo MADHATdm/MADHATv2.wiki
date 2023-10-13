@@ -24,7 +24,7 @@ Before running MADHAT 2.0, one should ensure that the run parameters are set to 
     P_bar_zero_out_threshold_denom = 1e4
     energy_fraction_zero_out_threshold_denom = 1e4
 
-    #filepaths
+    #filenames
     model_filename = "Input/dmbb.dat"
     set_filename = "Input/set0.dat"
     NOBS_filename = "PMFdata/nobs8bpd.dat"
