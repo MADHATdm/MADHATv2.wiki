@@ -1,4 +1,4 @@
-Before running MADHAT 2.0, one should ensure that the run parameters are set to their liking. Said parameters are can be edited at the top of MADHAT_2_0.py, shown below:
+Before running MADHAT 2.0, one should ensure that the run parameters are set to their liking. Said parameters are can be edited at the top of madhat2.py, shown below:
 
     #!/usr/bin/env python
     # coding: utf-8
