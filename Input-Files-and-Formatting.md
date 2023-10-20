@@ -1,5 +1,5 @@
 ## Dwarf Set Files
-The dwarfset.dat files are formatted in the same manner as in MADHAT 1.0 (please see [MADHAT 1.0's Input Files and Formatting page](https://github.com/MADHATdm/MADHAT/wiki/Input-Files-and-Formatting)). The file `set0.dat` contains every dwarf listed in [Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/Dwarf-ID-Numbers) besides Carina III while `set0wcariii.dat` does in fact include every dwarf listed in [Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/Dwarf-ID-Numbers).
+The dwarfset.dat files are formatted in the same manner as in MADHAT 1.0 (please see [MADHAT 1.0's Input Files and Formatting page](https://github.com/MADHATdm/MADHAT/wiki/Input-Files-and-Formatting)). The file `set0.dat` contains the dwarfs with the following ID numbers (please see [Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/Dwarf-ID-Numbers) for the dwarfs' ID number assignments): 1-9, 11, 13-29, 31-38, 40-42, 44-46, 48-56, 58, 64, 76, and 86. The set file `set0wcariii.dat` includes all of `set0.dat`'s dwarfs, along with Carina III (ID number: 10).
 
 ## Model Files
 The model files are formatted according to the following example:
