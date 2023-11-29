@@ -24,11 +24,9 @@ Before running MADHAT 2.0, one should ensure that the run parameters are set to 
     P_bar_zero_out_threshold_denom = 1e4
     energy_fraction_zero_out_threshold_denom = 1e4
 
-    #filenames
+    #model and set filenames
     model_filename = "Input/dmbb.dat"
     set_filename = "Input/set0.dat"
-    NOBS_filename = "PMFdata/nobs8bpd.dat"
-    pmf_data_filename = "PMFdata/pmf8bpd.dat"
 
 These parameters can be described as follows:
 * `beta_target` (default = 0.95) sets the desired confidence level for the exclusion bound.
