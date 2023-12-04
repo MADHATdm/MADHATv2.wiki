@@ -2,95 +2,95 @@ MADHAT 2.0 includes PMF data and Fermi-LAT exposures and photon counts for 92 dw
 
 The following is a list of the 92 dwarfs (formatted as "\<dwarf ID number\>. \<dwarf name\>") included in MADHAT 2.0:
 
-1. Aquarius_II
-1. Bootes_I
-1. Bootes_II
-1. Bootes_III
-1. Canes_Venatici_I
-1. Canes_Venatici_II
-1. Canis_Major
+1. Aquarius II
+1. Bootes I
+1. Bootes II
+1. Bootes III
+1. Canes Venatici I
+1. Canes Venatici II
+1. Canis Major
 1. Carina
-1. Carina_II
-1. Carina_III
-1. Cetus_II
-1. Cetus_III
-1. Columba_I
-1. Coma_Berenices
-1. Crater_II
+1. Carina II
+1. Carina III
+1. Cetus II
+1. Cetus III
+1. Columba I
+1. Coma Berenices
+1. Crater II
 1. Draco
-1. Draco_II
-1. Eridanus_II
-1. Eridanus_III
+1. Draco II
+1. Eridanus II
+1. Eridanus III
 1. Fornax
-1. Grus_I
-1. Grus_II
+1. Grus I
+1. Grus II
 1. Hercules
-1. Horologium_I
-1. Horologium_II
-1. Hydra_II
-1. Hydrus_I
-1. Indus_II
-1. Kim_2
-1. Laevens_3
-1. Leo_I
-1. Leo_II
-1. Leo_IV
-1. Leo_T
-1. Leo_V
-1. Pegasus_III
-1. Phoenix_II
-1. Pictor_I
-1. Pictor_II
-1. Pisces_II
-1. Reticulum_II
-1. Reticulum_III
+1. Horologium I
+1. Horologium II
+1. Hydra II
+1. Hydrus I
+1. Indus II
+1. Kim 2
+1. Laevens 3
+1. Leo I
+1. Leo II
+1. Leo IV
+1. Leo T
+1. Leo V
+1. Pegasus III
+1. Phoenix II
+1. Pictor I
+1. Pictor II
+1. Pisces II
+1. Reticulum II
+1. Reticulum III
 1. Sagittarius
-1. Sagittarius_II
+1. Sagittarius II
 1. Sculptor
-1. Segue_1
-1. Segue_2
+1. Segue 1
+1. Segue 2
 1. Sextans
-1. Triangulum_II
-1. Tucana_II
-1. Tucana_III
-1. Tucana_IV
-1. Tucana_V
-1. Ursa_Major_I
-1. Ursa_Major_II
-1. Ursa_Minor
-1. Virgo_I
-1. Willman_1
-1. Antlia_II
-1. Balbinot_1
-1. Bliss_1
-1. Bootes_IV
-1. Bootes_V
-1. Centaurus_I
-1. DELVE_1
-1. DELVE_2
-1. DELVE_3
-1. DELVE_4
-1. DELVE_5
-1. DES_1
-1. DES_3
-1. DES_4
-1. DES_5
-1. DES_Sgr_1
-1. DES_Sgr_2
-1. Eridanus_IV
-1. Gaia_3
-1. HSC_1
-1. Kim_1
-1. Kim_3
-1. Koposov_1
-1. Koposov_2
-1. Laevens_1
-1. Leo_Minor_I
-1. Munoz_1
-1. Pegasus_IV
-1. PS1_1
-1. Segue_3
-1. Smash_1
-1. Torrealba_1
-1. Virgo_II
-1. YMCA_1
+1. Triangulum II
+1. Tucana II
+1. Tucana III
+1. Tucana IV
+1. Tucana V
+1. Ursa Major I
+1. Ursa Major II
+1. Ursa Minor
+1. Virgo I
+1. Willman 1
+1. Antlia II
+1. Balbinot 1
+1. Bliss 1
+1. Bootes IV
+1. Bootes V
+1. Centaurus I
+1. DELVE 1
+1. DELVE 2
+1. DELVE 3
+1. DELVE 4
+1. DELVE 5
+1. DES 1
+1. DES 3
+1. DES 4
+1. DES 5
+1. DES Sgr 1
+1. DES Sgr 2
+1. Eridanus IV
+1. Gaia 3
+1. HSC 1
+1. Kim 1
+1. Kim 3
+1. Koposov 1
+1. Koposov 2
+1. Laevens 1
+1. Leo Minor I
+1. Munoz 1
+1. Pegasus IV
+1. PS1 1
+1. Segue 3
+1. Smash 1
+1. Torrealba 1
+1. Virgo II
+1. YMCA 1
