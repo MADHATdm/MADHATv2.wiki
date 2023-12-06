@@ -1,4 +1,4 @@
-Before running MADHAT 2.0, one should ensure that the run parameters are set to their liking. Said parameters are can be edited at the top of madhat2.py, shown below:
+Before running MADHAT v2, one should ensure that the run parameters are set to their liking. Said parameters are can be edited at the top of madhat2.py, shown below:
 
     #!/usr/bin/env python
     # coding: utf-8
@@ -44,7 +44,7 @@ These parameters can be described as follows:
 <!-- * `NOBS_filename`: <filepath/filename> for the data to be used concerning photon counts from the target dwarfs. Please see [Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/Energy-Bins) for more information. -->
 <!-- * `pmf_data_filename`: <filepath/filename> for the background count probability mass functions to be used. Please see [Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/Energy-Bins) for more information. --><!-- I reminded myself how to do comments via the Optimal Weighting page of the Wiki I think after Googling and looking at this article: https://gist.github.com/jonikarppinen/47dc8c1d7ab7e911f4c9 -->
 
-In order to run MADHAT 2.0, type
+In order to run MADHAT v2, type
 
     python3 madhat2.py
 
