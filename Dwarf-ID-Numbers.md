@@ -94,3 +94,4 @@ The following is a list of the 92 dwarfs (formatted as "\<dwarf ID number\>. \<d
 1. Torrealba 1
 1. Virgo II
 1. YMCA 1
+1. Ursa Major III
