@@ -9,5 +9,5 @@ MADHAT wiki contents:
 [Input Files and Formatting](https://github.com/MADHATdm/MADHATv2/wiki/Input-Files-and-Formatting)  
 [Optimal Weights](https://github.com/MADHATdm/MADHATv2/wiki/Optimal-Weights)  
 [Output Formatting](https://github.com/MADHATdm/MADHATv2/wiki/Output-Formatting)  
-[Required Libraries](https://github.com/MADHATdm/MADHATv2/wiki/Required-Libraries)  
+[Required Language and Libraries](https://github.com/MADHATdm/MADHATv2/wiki/Required-Language-and-Libraries)  
 [Running MADHAT v2](https://github.com/MADHATdm/MADHATv2/wiki/Running-MADHAT-v2)
