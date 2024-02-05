@@ -16,6 +16,6 @@ MADHATv2 includes the option to conduct a multi-energy-binned analysis. We've de
 1. [56.23413252, 74.98942093)  
 1. [74.98942093, 100]  
 
-Please note that, in addition to setting `binning` to `1`, `NOBS_filepath` should be set to `PMFdata/nobs8bpd.dat` and `pmf_data_filepath` should be set to `PMFdata/pmf8bpd.dat` within `madhat2.py` if a multi-energy-binned analysis is desired. 
-
-We've denoted the single-energy-binned approach as "1b" (short for "1 bin"). Please note that, in addition to setting `binning` to `0`, `NOBS_filepath` should be set to `PMFdata/nobs1b.dat` and `pmf_data_filepath` should be set to `PMFdata/pmf1b.dat` within `madhat2.py` if a single-energy-binned analysis is desired.
+%Please note that, in addition to setting `binning` to `1`, `NOBS_filepath` should be set to `PMFdata/nobs8bpd.dat` and `pmf_data_filepath` should be set to `PMFdata/pmf8bpd.dat` within `madhat2.py` if a multi-energy-binned analysis is desired. 
+%
+We've denoted the single-energy-binned approach as "1b" (short for "1 bin").% Please note that, in addition to setting `binning` to `0`, `NOBS_filepath` should be set to `PMFdata/nobs1b.dat` and `pmf_data_filepath` should be set to `PMFdata/pmf1b.dat` within `madhat2.py` if a single-energy-binned analysis is desired.
