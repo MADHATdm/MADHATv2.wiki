@@ -3,7 +3,7 @@
 
 MADHATv2 places bounds on the dark matter annihilation cross section through a Fermi-LAT-data-based, model-independent analysis of dark matter annihilation into gamma rays within dwarf galaxies/dwarf-like objects. The tool features improved sensitivity to dark matter models relative to version 1.0 via photon weighting by dwarf galaxy of origin and energy.
 
-MADHAT wiki contents:  
+MADHATv2 wiki contents:  
 [Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/Dwarf-ID-Numbers)  
 [Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/Energy-Bins)  
 [Input Files and Formatting](https://github.com/MADHATdm/MADHATv2/wiki/Input-Files-and-Formatting)  
