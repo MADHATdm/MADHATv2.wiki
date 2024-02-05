@@ -1,4 +1,4 @@
-MADHAT v2 needs the Python programming language (Python 3.8.8 in particular was the version used in testing) as well as the [NumPy](https://numpy.org) and [SciPy](https://scipy.org) libraries in order to run.
+MADHATv2 needs the Python programming language (Python 3.8.8 in particular was the version used in testing) as well as the [NumPy](https://numpy.org) and [SciPy](https://scipy.org) libraries in order to run.
 
 [Python Documentation](https://docs.python.org/3/)
 
