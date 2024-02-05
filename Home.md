@@ -10,4 +10,4 @@ MADHATv2 wiki contents:
 [Optimal Weights](https://github.com/MADHATdm/MADHATv2/wiki/Optimal-Weights)  
 [Output Formatting](https://github.com/MADHATdm/MADHATv2/wiki/Output-Formatting)  
 [Required Language and Libraries](https://github.com/MADHATdm/MADHATv2/wiki/Required-Language-and-Libraries)  
-[Running MADHATv2](https://github.com/MADHATdm/MADHATv2/wiki/Running-MADHAT-v2)
+[Running MADHATv2](https://github.com/MADHATdm/MADHATv2/wiki/Running-MADHATv2)
