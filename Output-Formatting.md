@@ -1,4 +1,4 @@
-The output files are formatted in the same manner as in MADHATv1 (please see MADHATv1's [Output Formatting](https://github.com/MADHATdm/MADHAT/wiki/Output-Format-and-Options#output-formatting)). The main structural difference between these output files and those of MADHAT v1 is that the `Nbound` columns in these MADHATv2 output files are entirely filled with 0s as $N_{bound}$ bears no meaning in the MADHATv2 analysis.
+The output files are formatted in the same manner as in MADHATv1 (please see MADHATv1's [Output Formatting](https://github.com/MADHATdm/MADHAT/wiki/Output-Format-and-Options#output-formatting)). The main structural difference between these output files and those of MADHATv1 is that the `Nbound` columns in these MADHATv2 output files are entirely filled with 0s as $N_{bound}$ bears no meaning in the MADHATv2 analysis.
 
 A given output file begins with a full copy of the contents of the set file used to create it (paired with a column of "#"s on the left side), followed by a line consisting solely of a "#", and finishing with the results proper. The "results proper" are formatted according to the following example:
 
