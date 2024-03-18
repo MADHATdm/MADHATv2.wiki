@@ -3,6 +3,11 @@
 
 MADHATv2 places bounds on the dark matter annihilation cross section through a Fermi-LAT-data-based, model-independent analysis of dark matter annihilation into gamma rays within dwarf galaxies/dwarf-like objects. The tool features improved sensitivity to dark matter models relative to version 1.0 via photon weighting by dwarf galaxy of origin and energy.
 
+If you use MADHAT, please cite the following papers:  
+\[1\] K. Boddy, D. Kumar, D. Marfatia, and P. Sandick, Phys.Rev.D 97 (2018) no.9, 095031, https://arxiv.org/abs/1802.03826  
+\[2\] K. Boddy, S. Hill, J. Kumar, P. Sandick, and B. Shams Es Haghi, Comput.Phys.Commun. 261 (2021) 107815, https://arxiv.org/abs/1910.02890  
+\[3\] K. Boddy, Z. Carter, J. Kumar, L. Rufino, P. Sandick, and N. Tapia-Arellano, https://arxiv.org/abs/2401.05327<!-- Reminded myself about how to do comments via the "Markdown"(?) of "Running MADHAT"; used tbekolay's answer on https://stackoverflow.com/questions/24575680/new-lines-inside-paragraph-in-readme-md to remind(?) myself how to get new lines but not "large" spaces between the citations; copied this from the README.md and copied basic structure from the MADHATv1 GitHub; didn't leave a comment like this on the README.md as that didn't seems appropriate -->
+
 MADHATv2 wiki contents:  
 [Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/Dwarf-ID-Numbers)  
 [Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/Energy-Bins)  
