@@ -29,7 +29,7 @@ Before running MADHATv2, one should ensure that the run parameters are set to th
     energy_fraction_zero_out_threshold_denom = 1e4
 
 These parameters can be described as follows:
-* `beta_target` (default = 0.95) sets the desired confidence level for the exclusion bound.
+* `beta_target` (default = 0.95): sets the desired confidence level for the exclusion bound.
 * `binning`: takes the value 0 or 1. If `binning` = 1, then a multi-energy-binned (8bpd) analysis will be performed. If `binning` = 0, then a single-energy-binned (1b) analysis will be performed. For more information, please see [Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/Energy-Bins).
 * `weighting_type_flag`: takes the value 0 or 1. If `weighting_type_flag` = 1, then optimal weights will be calculated and used, as described in [Optimal Weights](https://github.com/MADHATdm/MADHATv2/wiki/Optimal-Weights). If `weighting_type_flag` = 0 then weights will be selected by the user, in the array `weights_original`. Please note that if `weighting_type_flag` is set to 0, `weights_original` must have a shape of (\<number of dwarfs being used in analysis\>, \<number of energy bins being used in analysis\>).
 * `beta_tolerance` (default = 0.001): takes a positive value less than 1. Decreasing `beta_tolerance` improves accuracy, at the cost of computational efficiency.
