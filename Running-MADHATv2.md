@@ -5,6 +5,10 @@ Before running MADHATv2, one should ensure that the run parameters are set to th
     
     import numpy as np
     
+    #model and set filenames
+    model_filename = "Input/dmbb.dat"
+    set_filename = "Input/set0.dat"
+
     #target beta and related
     beta_target = 0.95
     beta_tolerance = 0.001
@@ -23,10 +27,6 @@ Before running MADHATv2, one should ensure that the run parameters are set to th
     P_sig_ij_tol_denom = 1e4
     P_bar_zero_out_threshold_denom = 1e4
     energy_fraction_zero_out_threshold_denom = 1e4
-
-    #model and set filenames
-    model_filename = "Input/dmbb.dat"
-    set_filename = "Input/set0.dat"
 
 These parameters can be described as follows:
 * `beta_target` (default = 0.95) sets the desired confidence level for the exclusion bound.
