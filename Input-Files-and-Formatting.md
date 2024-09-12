@@ -4,19 +4,19 @@ A dwarfset.dat file contains the parameters for the dwarfs the user would like t
  formatted in the same manner as in MADHATv1 (please see [MADHATv1's Input Files and Formatting page](https://github.com/MADHATdm/MADHAT/wiki/Input-Files-and-Formatting)). 
 
 There are thirteen pre-defined dwarf sets, including selected dwarfs and J-factors for each, located in the directory `Input`:
-`set0.dat` [[A. Albert et al. [Fermi-LAT & DES] [arXiv:1611.03184]](https://doi.org/10.3847/1538-4357/834/2/110), [A. B. Pace & L. E. Strigari [arXiv:1802.06811]](https://doi.org/10.1093/mnras/sty2839), [K. K. Boddy, J. Kumar, A. B. Pace, J. Runburg, & L. E. Strigari [arXiv:1909.13197]](https://doi.org/10.1103/PhysRevD.102.023029), [W. Cerny et al. [DELVE] [arXiv:2203.11788]](https://doi.org/10.3847/1538-4357/aca1c3), and [M. E. Heiger et al. [DELVE] [arXiv:2308.08602]](https://doi.org/10.48550/arXiv.2308.08602)] 
-`set0wcariii.dat` [`set0.dat` references plus [T. S. Li et al. [MagLiteS] [arXiv:1802.06810]](https://doi.org/10.3847/1538-4357/aab666)] 
-`set0wumiii.dat` [`set0.dat` references plus [R. Errani, J. F. Navarro, S. E. T. Smith, & A. W. McConnachie [arXiv:2311.10134]](https://doi.org/10.3847/1538-4357/ad2267)] 
-`set1.dat` [[Geringer-Sameth, Koushiappas, & Walker (2013)](https://iopscience.iop.org/article/10.1088/0004-637X/801/2/74) and [Simon et al. (2015)](https://iopscience.iop.org/article/10.1088/0004-637X/808/1/95) as collected in [Albert et al. (2017)](https://doi.org/10.3847/1538-4357/834/2/110)] 
-`set1a.dat` 
-`set1b.dat` 
-`set1c.dat` 
-`set2.dat` [[Evans, Sanders, & Geringer-Sameth (2016)](https://doi.org/10.1103/PhysRevD.93.103512)] 
-`set3.dat` [[Hayashi et al. (2016)](https://academic.oup.com/mnras/article-abstract/461/3/2914/2608532?redirectedFrom=fulltext)] 
-`set4.dat` [[Ichikawa et al. (2017)](https://academic.oup.com/mnras/article-abstract/468/3/2884/3077187?redirectedFrom=fulltext) and [(2018)](https://academic.oup.com/mnras/article-abstract/479/1/64/5017795?redirectedFrom=fulltext)] 
-`set5.dat` [[Boddy et al. (2017)](https://dx.doi.org/10.1103/PhysRevD.95.123008)] 
-`set6.dat` [[Pace & Strigari (2018)](https://academic.oup.com/mnras/article-abstract/482/3/3480/5142321?redirectedFrom=fulltext)] 
-`set7.dat` [[Petac, Ullio, & Valli (2018)](https://dx.doi.org/10.1088/1475-7516/2018/12/039)] 
+`set0.dat` [[A. Albert et al. [Fermi-LAT & DES] [arXiv:1611.03184]](https://doi.org/10.3847/1538-4357/834/2/110), [A. B. Pace & L. E. Strigari [arXiv:1802.06811]](https://doi.org/10.1093/mnras/sty2839), [K. K. Boddy, J. Kumar, A. B. Pace, J. Runburg, & L. E. Strigari [arXiv:1909.13197]](https://doi.org/10.1103/PhysRevD.102.023029), [W. Cerny et al. [DELVE] [arXiv:2203.11788]](https://doi.org/10.3847/1538-4357/aca1c3), and [M. E. Heiger et al. [DELVE] [arXiv:2308.08602]](https://doi.org/10.48550/arXiv.2308.08602)]  
+`set0wcariii.dat` [`set0.dat` references plus [T. S. Li et al. [MagLiteS] [arXiv:1802.06810]](https://doi.org/10.3847/1538-4357/aab666)]  
+`set0wumiii.dat` [`set0.dat` references plus [R. Errani, J. F. Navarro, S. E. T. Smith, & A. W. McConnachie [arXiv:2311.10134]](https://doi.org/10.3847/1538-4357/ad2267)]  
+`set1.dat` [[Geringer-Sameth, Koushiappas, & Walker (2013)](https://iopscience.iop.org/article/10.1088/0004-637X/801/2/74) and [Simon et al. (2015)](https://iopscience.iop.org/article/10.1088/0004-637X/808/1/95) as collected in [Albert et al. (2017)](https://doi.org/10.3847/1538-4357/834/2/110)]  
+`set1a.dat`  
+`set1b.dat`  
+`set1c.dat`  
+`set2.dat` [[Evans, Sanders, & Geringer-Sameth (2016)](https://doi.org/10.1103/PhysRevD.93.103512)]  
+`set3.dat` [[Hayashi et al. (2016)](https://academic.oup.com/mnras/article-abstract/461/3/2914/2608532?redirectedFrom=fulltext)]  
+`set4.dat` [[Ichikawa et al. (2017)](https://academic.oup.com/mnras/article-abstract/468/3/2884/3077187?redirectedFrom=fulltext) and [(2018)](https://academic.oup.com/mnras/article-abstract/479/1/64/5017795?redirectedFrom=fulltext)]  
+`set5.dat` [[Boddy et al. (2017)](https://dx.doi.org/10.1103/PhysRevD.95.123008)]  
+`set6.dat` [[Pace & Strigari (2018)](https://academic.oup.com/mnras/article-abstract/482/3/3480/5142321?redirectedFrom=fulltext)]  
+`set7.dat` [[Petac, Ullio, & Valli (2018)](https://dx.doi.org/10.1088/1475-7516/2018/12/039)]  
 
 Set 0 (file `set0.dat`) contains the dwarfs with the following ID numbers (please see [Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/Dwarf-ID-Numbers) for the dwarfs' ID number assignments): 1-6, 8-9, 11, 13-29, 31-38, 40-42, 44-46, 48-56, 58, 64, 76, and 86. Set 0 with Carina III (file `set0wcariii.dat`) includes all of `set0.dat`'s dwarfs along with Carina III (ID number: 10). Set 0 with Ursa Major III (file `set0wumiii.dat`) includes all of `set0.dat`'s dwarfs along with Ursa Major III (ID number: 93).
 
