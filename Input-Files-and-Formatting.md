@@ -33,7 +33,7 @@ To define a new dwarf set, use the template settemplate.dat, which is a space-se
     # -dJ: negative error in log10(J)
     ###########################################################
     # ID          J       +dJ    -dJ
-    46	          19.41   .39     .40
+    46            19.41   .39     .40
 
 ## Model Files
 The model files are formatted according to the following example:
