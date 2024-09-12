@@ -20,6 +20,21 @@ There are thirteen pre-defined dwarf sets, including selected dwarfs and J-facto
 
 Set 0 (file `set0.dat`) contains the dwarfs with the following ID numbers (please see [Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/Dwarf-ID-Numbers) for the dwarfs' ID number assignments): 1-6, 8-9, 11, 13-29, 31-38, 40-42, 44-46, 48-56, 58, 64, 76, and 86. Set 0 with Carina III (file `set0wcariii.dat`) includes all of `set0.dat`'s dwarfs along with Carina III (ID number: 10). Set 0 with Ursa Major III (file `set0wumiii.dat`) includes all of `set0.dat`'s dwarfs along with Ursa Major III (ID number: 93).
 
+To define a new dwarf set, use the template settemplate.dat, which is a space-separated table of the following form:
+
+    ############################################################
+    # MADHAT (Model-Agnostic Dark Halo Analysis Tool) 
+    # Dwarf Set: Template
+    # Ref:
+    #
+    # ID: ID of dwarf galaxy to be analyzed
+    # J: log10 of the J-factor [GeV^2 cm^-5] for the dwarf galaxy
+    # +dJ: positive error in log10(J)
+    # -dJ: negative error in log10(J)
+    ###########################################################
+    # ID          J       +dJ    -dJ
+    46	          19.41   .39     .40
+
 ## Model Files
 The model files are formatted according to the following example:
 
