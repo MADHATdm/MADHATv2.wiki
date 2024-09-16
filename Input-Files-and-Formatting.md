@@ -35,8 +35,8 @@ To define a new target set, use the template settemplate.dat, which is a space-s
     # ID          J       +dJ    -dJ
     46            19.41   .39     .40
 
-## Model Files
-The model files are formatted according to the following example:
+## Dark Matter Model Files
+The dark matter model files are formatted according to the following example:
 
     ############################################################
     # MADHAT (Model-Agnostic Dark Halo Analysis Tool)
