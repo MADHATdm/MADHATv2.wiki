@@ -5,7 +5,7 @@ Before running MADHATv2, one should ensure that the run parameters are set to th
     
     import numpy as np
     
-    #model and set filenames
+    #dark matter model and target set filenames
     model_filename = "Input/dmbb.dat"
     set_filename = "Input/set0.dat"
 
