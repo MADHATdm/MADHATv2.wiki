@@ -9,10 +9,10 @@ If you use MADHAT, please cite the following papers:
 \[3\] K. Boddy, Z. Carter, J. Kumar, L. Rufino, P. Sandick, and N. Tapia-Arellano, https://arxiv.org/abs/2401.05327<!-- Reminded myself about how to do comments via the "Markdown"(?) of "Running MADHAT"; used tbekolay's answer on https://stackoverflow.com/questions/24575680/new-lines-inside-paragraph-in-readme-md to remind(?) myself how to get new lines but not "large" spaces between the citations; copied this from the README.md and copied basic structure from the MADHATv1 GitHub; didn't leave a comment like this on the README.md as that didn't seems appropriate -->
 
 MADHATv2 wiki contents:  
-[Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/5)-Dwarf-ID-Numbers)  
-[Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/7)-Energy-Bins)  
-[Input Files and Formatting](https://github.com/MADHATdm/MADHATv2/wiki/3)-Input-Files-and-Formatting)  
-[Optimal Weights](https://github.com/MADHATdm/MADHATv2/wiki/6)-Optimal-Weights)  
-[Output Formatting](https://github.com/MADHATdm/MADHATv2/wiki/4)-Output-Formatting)  
-[Required Language and Libraries](https://github.com/MADHATdm/MADHATv2/wiki/1)-Required-Language-and-Libraries)  
-[Running MADHATv2](https://github.com/MADHATdm/MADHATv2/wiki/2)-Running-MADHATv2)
+[Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/5\)-Dwarf-ID-Numbers)  
+[Energy Bins](https://github.com/MADHATdm/MADHATv2/wiki/7\)-Energy-Bins)  
+[Input Files and Formatting](https://github.com/MADHATdm/MADHATv2/wiki/3\)-Input-Files-and-Formatting)  
+[Optimal Weights](https://github.com/MADHATdm/MADHATv2/wiki/6\)-Optimal-Weights)  
+[Output Formatting](https://github.com/MADHATdm/MADHATv2/wiki/4\)-Output-Formatting)  
+[Required Language and Libraries](https://github.com/MADHATdm/MADHATv2/wiki/1\)-Required-Language-and-Libraries)  
+[Running MADHATv2](https://github.com/MADHATdm/MADHATv2/wiki/2\)-Running-MADHATv2)
