@@ -18,7 +18,7 @@ There are thirteen pre-defined dwarf sets, including selected dwarfs and J-facto
 `set6.dat` [[Pace & Strigari (2018)](https://academic.oup.com/mnras/article-abstract/482/3/3480/5142321?redirectedFrom=fulltext)]  
 `set7.dat` [[Petac, Ullio, & Valli (2018)](https://dx.doi.org/10.1088/1475-7516/2018/12/039)]  
 
-Set 0 (file `set0.dat`) contains the dwarfs with the following ID numbers (please see [Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/Dwarf-ID-Numbers) for the dwarfs' ID number assignments): 1-6, 8-9, 11, 13-29, 31-38, 40-42, 44-46, 48-56, 58, 64, 76, and 86. Set 0 with Carina III (file `set0wcariii.dat`) includes all of `set0.dat`'s dwarfs along with Carina III (ID number: 10). Set 0 with Ursa Major III (file `set0wumiii.dat`) includes all of `set0.dat`'s dwarfs along with Ursa Major III (ID number: 93).
+Set 0 (file `set0.dat`) contains the dwarfs with the following ID numbers (please see [Dwarf ID Numbers](https://github.com/MADHATdm/MADHATv2/wiki/5\)-Dwarf-ID-Numbers) for the dwarfs' ID number assignments): 1-6, 8-9, 11, 13-29, 31-38, 40-42, 44-46, 48-56, 58, 64, 76, and 86. Set 0 with Carina III (file `set0wcariii.dat`) includes all of `set0.dat`'s dwarfs along with Carina III (ID number: 10). Set 0 with Ursa Major III (file `set0wumiii.dat`) includes all of `set0.dat`'s dwarfs along with Ursa Major III (ID number: 93).
 
 To define a new target set, use the template `settemplate.dat`, which is a space-separated table of the following form:
 
