@@ -1,7 +1,5 @@
 ## Target Set Files
-A dwarfset.dat file contains the parameters for the targets the user would like to analyze. This file must contain the ID numbers and J-factors (with errors) for the targets to be considered. There are thirteen pre-defined dwarf set files included in the MADHATv2 package, plus a template file, settemplate.dat.
-
- formatted in the same manner as in MADHATv1 (please see [MADHATv1's Input Files and Formatting page](https://github.com/MADHATdm/MADHAT/wiki/Input-Files-and-Formatting)). 
+A dwarfset.dat file contains the parameters for the targets the user would like to analyze. This file must contain the ID numbers and J-factors (with errors) for the targets to be considered. There are thirteen pre-defined dwarf set files included in the MADHATv2 package, plus a template file, `settemplate.dat`. 
 
 There are thirteen pre-defined dwarf sets, including selected dwarfs and J-factors for each, located in the directory `Input`:
 `set0.dat` [[A. Albert et al. [Fermi-LAT & DES] [arXiv:1611.03184]](https://doi.org/10.3847/1538-4357/834/2/110), [A. B. Pace & L. E. Strigari [arXiv:1802.06811]](https://doi.org/10.1093/mnras/sty2839), [K. K. Boddy, J. Kumar, A. B. Pace, J. Runburg, & L. E. Strigari [arXiv:1909.13197]](https://doi.org/10.1103/PhysRevD.102.023029), [W. Cerny et al. [DELVE] [arXiv:2203.11788]](https://doi.org/10.3847/1538-4357/aca1c3), and [M. E. Heiger et al. [DELVE] [arXiv:2308.08602]](https://doi.org/10.48550/arXiv.2308.08602)]  
