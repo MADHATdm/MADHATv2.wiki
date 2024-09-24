@@ -1,5 +1,3 @@
-The output files are formatted in the same manner as in MADHATv1 (please see MADHATv1's [Output Formatting](https://github.com/MADHATdm/MADHAT/wiki/Output-Format-and-Options#output-formatting)). The main structural difference between these output files and those of MADHATv1 is that the `Nbound` columns in these MADHATv2 output files are entirely filled with 0s as $N_{bound}$ bears no meaning in the MADHATv2 analysis.
-
 A given output file begins with a full copy of the contents of the set file used to create it (paired with a column of "#"s on the left side), followed by a line consisting solely of a "#", and finishing with the results proper. The "results proper" are formatted according to the following example:
 
     # #####################################################################################################################################################################
@@ -25,5 +23,7 @@ Column descriptions are as follows:
 1. `sigv(cm^3 s^-1)`: $\beta$-level confidence upper bound on $(\sigma v)_0$ in cm<sup>3</sup> s<sup>-1</sup>
 1. `+dsigv`: additive uncertainty for the $\beta$-level confidence upper bound on $(\sigma v)_0$ in the same units as in `sigv(cm^3 s^-1)`
 1. `-dsigv`: subtractive uncertainty for the $\beta$-level confidence upper bound on $(\sigma v)_0$ in the same units as in `sigv(cm^3 s^-1)`
+
+The output files are formatted in the same manner as in MADHATv1 (please see MADHATv1's [Output Formatting](https://github.com/MADHATdm/MADHAT/wiki/Output-Format-and-Options#output-formatting)). The main structural difference between these output files and those of MADHATv1 is that the `Nbound` columns in these MADHATv2 output files are entirely filled with 0s as $N_{bound}$ bears no meaning in the MADHATv2 analysis.
 
 <!-- Learned how to make superscripts in Markdown from https://gist.github.com/bt5e/7507535#file-gistfile1-md and https://gist.githubusercontent.com/bt5e/7507535/raw/7eaa015130b2b8b2372e41f81cc5c1c6a1407972/gistfile1.md -->
