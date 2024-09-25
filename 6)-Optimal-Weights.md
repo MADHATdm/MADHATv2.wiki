@@ -1,6 +1,6 @@
 MADHATv2 includes the option to optimally weight the photons. Following the logic laid out in A. Geringer-Sameth, S. M. Koushiappas, and M. G. Walker (2015)<sup>*</sup>, we weight a given photon by how likely it is to be from dark matter vs from some background source. To be particular, these optimal weights are the expected dark matter signal counts divided by the expected background counts for each photon's dwarf of origin and energy bin, with some factor constant across the weights (as the expected dark matter signal count depends upon $\Phi_{PP}$, a bound upon which is a result of the analysis).
 
-$`w_{i,j} = \frac{\overline{N}^S_{i,j}}{\overline{N}^B_{i,j}} = \frac{\Phi_{PP} (A_{eff}T)_i J_i F_j}{\overline{N}^B_{i,j}} \rightarrow \frac{(A_{eff}T)_i J_i F_j}{\overline{N}^B_{i,j}}`$ <!-- Thank you to nschloe on https://github.com/orgs/community/discussions/16993 for helping me figure out a solution to my parentheses issue! -->
+$`w_{i,j} = \frac{\overline{N}^S_{i,j}}{\overline{N}^B_{i,j}} = \frac{\Phi_{PP} (A_{eff}T)_i J_i F_j}{\overline{N}^B_{i,j}} \Rightarrow \frac{(A_{eff}T)_i J_i F_j}{\overline{N}^B_{i,j}}`$ <!-- Thank you to nschloe on https://github.com/orgs/community/discussions/16993 for helping me figure out a solution to my parentheses issue! -->
 
 &nbsp;  
 
