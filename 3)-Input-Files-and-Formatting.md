@@ -34,6 +34,7 @@ To define a new target set, use the template `settemplate.dat`, which is a space
     46            19.41   .39     .40
 
 ## Dark Matter Model Files
+A DMmodel.dat file contains a list of dark matter masses (in GeV), integrated (from from 1 to 100 GeV) photon spectra (as calculated with [PPPC4DMID](http://www.marcocirelli.net/PPPC4DMID.html)), and energy bin fractions (the fractions of the integrated energy spectrum contained in the 8bpd [8 bins per decade] energy bins). <!-- Copied some of this from the example DMmodel.dat’s header on the MADHATv2 GitHub --> There are six files of this type included in the MADHATv2 package. Four of such files are dmbb.dat, dmww.dat, dmmumu.dat, and dmtautau.dat, which are model files for dark matter annihilation to pairs of b quarks, W bosons, muons, and taus, respectively. The remaining two dark matter model files, dmboxa.dat and dmboxb.dat, are indicative of dark matter annihilation into a pair of scalars (each of mass 10 GeV and 60 GeV, respectively), with each scalar decaying into two photons, thereby producing box-like photon spectra. <!-- box spectra files descrips largely taken from 2024 paper -->
 The dark matter model files are formatted according to the following example:
 
     ############################################################
@@ -54,4 +55,4 @@ The dark matter model files are formatted according to the following example:
     500     33.6607     0.1153      0.1138      0.1109      ...
     ...     ...         ...         ...         ...         ... 
 
-Please note that, for the sake of visual clarity, only the first 3 of the 16 8bpd energy bin fractions and only the first 6 of the 9 masses included in `dmbb.dat` are shown. Also, the integrated photon spectrum values and bin fraction values are rounded to the 4<sup>th</sup> decimal place relative to their values in the actual `dmbb.dat`.
+Please note that, for the sake of visual clarity, only the first 3 of the 16 8bpd energy bin fractions and only the first 6 of the 9 masses included in `dmbb.dat` are shown. Also, the integrated photon spectrum values and bin fraction values are rounded to the 4<sup>th</sup> decimal place relative to their values in the actual `dmbb.dat`. These DMmodel.dat files can have as many mass lines as one so chooses.
