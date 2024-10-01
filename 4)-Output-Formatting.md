@@ -1,4 +1,4 @@
-A given output file begins with a full copy of the contents of the set file used to create it (paired with a column of "#"s on the left side), followed by a line consisting solely of a "#", and finishing with the results proper. The "results proper" are formatted according to the following example:
+A given output file begins with a header denoted by a left-hand column of "#"s and finishes with the results proper. The "results proper" (and an adjacent portion of the header) are formatted according to the following example:
 
     # #####################################################################################################################################################################
     # # Fermi_Pass8R3_239557417_681169985
