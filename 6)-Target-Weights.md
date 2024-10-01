@@ -1,8 +1,12 @@
 MADHATv2 includes the option to optimally weight the photons. 
 
+## Optimal Weights
 When using optimal weights, following the logic laid out in A. Geringer-Sameth, S. M. Koushiappas, and M. G. Walker (2015)<sup>*</sup>, we weight a given photon by how likely it is to be from dark matter vs from some background source. To be particular, these optimal weights are the expected dark matter signal counts $`\overline{N}^S_{i,j}`$ (each is equal to the product of the particle physics factor $`\Phi_{PP}`$, the corresponding exposure $`(A_{eff}T)_i`$, the corresponding J-factor $`J_i`$, and the corresponding energy bin fraction $`F_j`$) divided by the expected background counts $`\overline{N}^B_{i,j}`$ for each photon's dwarf of origin and energy bin, with some factor constant $`C`$ across the weights (as the expected dark matter signal count depends upon $\Phi_{PP}$, a bound upon which is a result of the analysis):
 
 $`w_{i,j} = \frac{\overline{N}^S_{i,j}}{\overline{N}^B_{i,j}} = \frac{\Phi_{PP} (A_{eff}T)_i J_i F_j}{\overline{N}^B_{i,j}} \Rightarrow C\frac{(A_{eff}T)_i J_i F_j}{\overline{N}^B_{i,j}}`$. <!-- Thank you to nschloe on https://github.com/orgs/community/discussions/16993 for helping me figure out a solution to my parentheses issue and https://www.overleaf.com/learn/latex/List_of_Greek_letters_and_math_symbols#Arrows for arrow syntax! -->
+
+## Custom Weights
+One can also assign custom weights to targets. In this scenario, the `weighting_type_flag` parameter should be set to `0`, and the desired weights should be given as the value of the `weights_original` parameter in the form of an array of shape (number of targets, number of energy bins).
 
 &nbsp;  
 
