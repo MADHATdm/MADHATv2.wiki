@@ -5,10 +5,10 @@ When using optimal weights, following the logic laid out in A. Geringer-Sameth, 
 
 $`w_{i,j} = \frac{\overline{N}^S_{i,j}}{\overline{N}^B_{i,j}} = \frac{\Phi_{PP} (A_{eff}T)_i J_i F_j}{\overline{N}^B_{i,j}} \Rightarrow C\frac{(A_{eff}T)_i J_i F_j}{\overline{N}^B_{i,j}}`$. <!-- Thank you to nschloe on https://github.com/orgs/community/discussions/16993 for helping me figure out a solution to my parentheses issue and https://www.overleaf.com/learn/latex/List_of_Greek_letters_and_math_symbols#Arrows for arrow syntax! -->
 
-The `weighting_type_flag` should be set to `1` to use this weighting scheme.
+The `weighting_type_flag` should be set to `1` in line 16 to use this weighting scheme.
 
 ## Custom Weights
-One can also assign custom weights to targets. In this scenario, the `weighting_type_flag` parameter should be set to `0`, and the desired weights should be given in line 17 as the value of the `weights_original` parameter in the form of an array of shape (number of targets, number of energy bins).
+One can also assign custom weights to targets. In this scenario, the `weighting_type_flag` parameter should be set to `0` in line 16, and the desired weights should be given in line 17 as the value of the `weights_original` parameter in the form of an array of shape (number of targets, number of energy bins).
 
 &nbsp;  
 
