@@ -2,7 +2,7 @@ MADHATv2 includes the option to adjust the energy binning of your analysis.
 
 ## Single-Bin Energy Binning
 
-It is possible to conduct one's analysis using a trivial, single-bin energy binning. We've denoted the single-energy-binned approach as "1b" (short for "1 bin"). The flag `binning` should be set to `0` in this case.
+It is possible to conduct one's analysis using a trivial, single-bin energy binning. We've denoted the single-energy-binned approach as "1b" (short for "1 bin"). The flag `binning` should be set to `0` in line 15 in this case.
 
 ## 16-Bin Energy Binning
 
@@ -24,7 +24,7 @@ One can also conduct an analysis using a pre-made set of 16 evenly-spaced logari
 1. [56.23413252, 74.98942093)  
 1. [74.98942093, 100].  
 
-The `binning` flag should be set to `1` to use this binning scheme.
+The `binning` flag should be set to `1` in line 15 to use this binning scheme.
 
 <!-- Please note that, in addition to setting `binning` to `1`, `NOBS_filepath` should be set to `PMFdata/nobs8bpd.dat` and `pmf_data_filepath` should be set to `PMFdata/pmf8bpd.dat` within `madhat2.py` if a multi-energy-binned analysis is desired.  -->
 <!-- -->
