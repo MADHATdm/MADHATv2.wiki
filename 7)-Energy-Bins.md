@@ -28,7 +28,7 @@ The `binning` flag should be set to `1` in line 15 to use this binning scheme.
 
 ## Custom Energy Binning
 
-If one wishes to create and implement their own energy binning scheme, they would need to create an observed count file and a pmf file both with the desired energy binning. The code of `madhat2.py` would also have to be tweaked to allow for this analysis. A relatively simple, acceptable tweak would be to set the values of `NOBS_filename` and `pmf_data_filename` in lines 33 and 34, respectively, to the filepaths of the custom observed count file and custom pmf file, respectively. With this code modification, one would enact the custom-energy-bin analysis by running `madhat2.py` with the `binning` flag set to `1`.
+If one wishes to create and implement their own energy binning scheme, they would need to create an observed count file and a pmf file both with the desired energy binning. The code of `madhat2.py` would also have to be tweaked to allow for this analysis. A relatively simple, acceptable tweak would be to set the values of `NOBS_filename` and `pmf_data_filename` in lines 33 and 34, respectively, to the filepaths of the custom observed count file and custom pmf file, respectively. With this code modification, one would enact the custom-energy-bin analysis by running `madhat2.py` with the `binning` flag set to `1` in line 15.
 
 <!-- Used this somewhat to educate saying "filepath" above vs "filename" and "`filepath/filename`" -->
 <!-- Please note that, in addition to setting `binning` to `1`, `NOBS_filepath` should be set to `PMFdata/nobs8bpd.dat` and `pmf_data_filepath` should be set to `PMFdata/pmf8bpd.dat` within `madhat2.py` if a multi-energy-binned analysis is desired.  -->
