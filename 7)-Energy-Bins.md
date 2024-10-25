@@ -26,6 +26,10 @@ One can also conduct an analysis using a pre-made set of 16 evenly-spaced logari
 
 The `binning` flag should be set to `1` in line 15 to use this binning scheme.
 
+## Custom Energy Binning
+
+If one wishes to create and implement their own energy binning scheme, they would need to create an observed count file and a pmf file both with the desired energy binning. The code of madhat2.py would also have to be tweaked to allow for this analysis. Namely, the values of `NOBS_filename` and `pmf_data_filename` in lines 33 and 34, respectively, should be set to the `filepath/filename` of the observed count file and the `filepath/filename` of the pmf file made with the custom binning, respectively.
+
 <!-- Please note that, in addition to setting `binning` to `1`, `NOBS_filepath` should be set to `PMFdata/nobs8bpd.dat` and `pmf_data_filepath` should be set to `PMFdata/pmf8bpd.dat` within `madhat2.py` if a multi-energy-binned analysis is desired.  -->
 <!-- -->
 <!--  Please note that, in addition to setting `binning` to `0`, `NOBS_filepath` should be set to `PMFdata/nobs1b.dat` and `pmf_data_filepath` should be set to `PMFdata/pmf1b.dat` within `madhat2.py` if a single-energy-binned analysis is desired. --><!-- I relearned how to write comments in Markdown (right?) via looking at the Markdown (right?) of "Running MADHATv2" I think. -->
