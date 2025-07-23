@@ -3,6 +3,13 @@ To verify proper installation, one can run the unedited `madhat21.py` in the MAD
 
 which should produce the following output and a corresponding `output.log` file in the main directory. Note: this can take over 10 minutes to complete.
 
+    # #####################################################################################################################################################################
+    # # Fermi_Pass8R3_239557417_681169985
+    # ###################################################################################OUTPUT############################################################################
+    # # Mass(GeV)   Spectrum     Beta    Nbound    PhiPP(cm^3 s^-1 GeV^-2)   +dPhiPP            -dPhiPP            sigv(cm^3 s^-1)      +dsigv             -dsigv
+    10	0.873413671312204	0.95	0	2.07728810088416e-30	3.85796911503081e-30	1.42164670433375e-30	5.97745902220434e-27	1.11014222265131e-26	4.09083117338893e-27
+    100	13.6097161539018	0.95	0	2.39475857637635e-30	4.42657016289428e-30	1.62577108022339e-30	4.42234407571135e-26	8.17444252155784e-26	3.00227303746331e-26
+    1000	45.7897194431443	0.95	0	1.10937190337392e-30	2.0220063520576e-30	7.59969130134701e-31	6.08904298016656e-25	1.10982471670717e-24	4.17126545472846e-25
 
 
 In following runs, one should make sure the following parameters are set to their liking. Said parameters can be edited at the top of `madhat21.py`, shown below:
